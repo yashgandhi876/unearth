@@ -520,7 +520,7 @@ function mountNavSpy() {
   if (buy && /^https:\/\//.test(url || '')) {
     buy.href = url; buy.removeAttribute('aria-disabled'); buy.textContent = 'Buy for $9.99';
     buy.rel = 'noopener';
-    const note = document.getElementById('get'); if (note) note.innerHTML = 'After paying you get an email with your download link. <a href="help.html#start">How to install</a>.';
+    const note = document.getElementById('get'); if (note) note.innerHTML = 'After paying you get an email with your download link and license key. <a href="help.html#start">How to install</a>.';
   } else buy?.addEventListener('click', e => e.preventDefault());
 }
 

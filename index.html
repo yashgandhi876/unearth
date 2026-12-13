@@ -80,7 +80,7 @@
       <div class="lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="16" r="1.3"/></svg></div>
       <h2>Your files never leave your Mac.</h2>
       <ul class="checks">
-        <li><b>No account, no servers, no analytics.</b> There is nothing to sign in to and nowhere to send your files.</li>
+        <li><b>No account, no analytics.</b> There is nothing to sign in to and nowhere to send your files. The only thing the app ever sends is your license key, to activate it.</li>
         <li><b>Read on your Mac.</b> Text in images uses Apple's Vision framework; meaning uses a small open model inside the app.</li>
         <li><b>Index kept private.</b> Stored only on your Mac, readable only by you, and kept out of Time Machine backups.</li>
         <li><b>Secrets skipped.</b> Password exports, private keys (.kdbx, .pem, id_rsa…) and text that looks like a secret key are never read.</li>
@@ -216,6 +216,7 @@
           <li>Search every PDF, scan, photo, document and spreadsheet by meaning</li>
           <li>Answer cards: amounts, due dates and policy numbers, ready to copy</li>
           <li>Runs 100% on your Mac, works offline</li>
+          <li>Use it on up to 2 of your Macs</li>
           <li>All future updates included</li>
           <li>macOS 14 Sonoma or later on Apple silicon</li>
         </ul>
@@ -224,15 +225,16 @@
         <p class="req">Needs a Mac with Apple silicon (M1 or newer) and macOS 14 or later.</p>
         <p class="terms">All sales are final. No refunds, so please try the free live demo first. Secure checkout by Dodo Payments, our reseller, which handles payment and sales tax.</p>
       </div>
-      <p id="get" class="get-note">After paying you get an email with your download link. <a href="help.html#start">How to install</a>.</p>
+      <p id="get" class="get-note">After paying you get an email with your download link and license key. <a href="help.html#start">How to install</a>.</p>
     </section>
 
     <section class="faq" id="faq">
       <h2>Questions</h2>
       <details><summary>How is this different from Spotlight?</summary><p>Spotlight matches the words you type. Unearth matches what you mean: “electricity bill” finds a statement that only says “Cascade Power &amp; Light” and “kWh”, and “beach photos” finds pictures by what's in them. That includes scanned PDFs and screenshots, ranked by what they mean rather than which words match.</p></details>
-      <details><summary>Does it work offline?</summary><p>Yes. Everything — reading files, recognising text, matching meaning — happens on your Mac, with or without the internet.</p></details>
+      <details><summary>Does it work offline?</summary><p>Yes. Activating your license key needs the internet once. After that everything — reading files, recognising text, matching meaning — happens on your Mac, with or without the internet.</p></details>
+      <details><summary>Can I use it on more than one Mac?</summary><p>Yes, each license key works on up to 2 Macs you own. Moving to a new Mac? Open Settings › License on the old one and click Deactivate, then activate on the new one.</p></details>
       <details><summary>Will it slow my Mac down?</summary><p>The first read happens in the background, newest files first, and slows down on battery or when your Mac is warm. After that it only reads files that change.</p></details>
-      <details><summary>Which Macs does it run on?</summary><p>macOS 14 Sonoma or later. It is fastest on Apple silicon.</p></details>
+      <details><summary>Which Macs does it run on?</summary><p>Macs with Apple silicon (M1 or newer) running macOS 14 Sonoma or later. It does not run on Intel Macs.</p></details>
       <details><summary>Does it use the cloud or an AI service?</summary><p>No. A small open-source model (all-MiniLM-L6-v2, 23 MB) runs inside the app, and text in images is read with Apple's Vision framework, which is part of macOS. Nothing is uploaded and there is no account.</p></details>
       <details><summary>What does it cost?</summary><p>$9.99 once. No subscription, and updates are included. All sales are final with no refunds, so try the live demo above first.</p></details>
       <details><summary>How do I delete the index?</summary><p>Settings › Index › Erase and Rebuild, or quit the app and delete ~/Library/Application Support/Unearth. Your files are never changed, only read.</p></details>
@@ -255,7 +257,7 @@
         <a href="index.html#safety">Safety</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of sale</a></div>
       <div><h4>Support</h4>
         <!-- Placeholder address: replace before launch. -->
-        <a href="mailto:yashgandhi2020@gmail.com">yashgandhi2020@gmail.com</a><span>Questions, bugs, feedback.</span></div>
+        <a href="mailto:codersam2020@gmail.com">codersam2020@gmail.com</a><span>Questions, bugs, feedback.</span></div>
     </nav>
     <div class="foot-base"><span>© 2026 Unearth</span><span>Made for people with too many PDFs.</span></div>
   </footer>
