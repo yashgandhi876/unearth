@@ -21,7 +21,7 @@
   <main class="doc">
     <h1>User guide</h1>
     <p class="doc-lede">What Unearth does, how it works, and how to get the most out of it.</p>
-    <nav class="toc"><a href="#what">What it does</a><a href="#start">Getting started</a><a href="#access">Folder access</a><a href="#search">Searching</a><a href="#keys">Shortcuts</a><a href="#trouble">Troubleshooting</a></nav>
+    <nav class="toc"><a href="#what">What it does</a><a href="#start">Getting started</a><a href="#firstopen">First open</a><a href="#access">Folder access</a><a href="#search">Searching</a><a href="#keys">Shortcuts</a><a href="#trouble">Troubleshooting</a></nav>
 
     <h2 id="what">What Unearth does</h2>
     <p>Unearth finds files on your Mac by what's in them. Describe a file the way you remember it, like “March electricity bill” or “passport”, and it shows the exact file, the passage that matched and the folder it's in.</p>
@@ -37,11 +37,20 @@
 
     <h2 id="start">Getting started</h2>
     <ol>
-      <li>Open <b>Unearth.dmg</b> and drag Unearth to Applications, then open it. It lives in the menu bar (the magnifying glass).</li>
+      <li>Open <b>Unearth.dmg</b> and drag Unearth to Applications, then open it. It lives in the menu bar (the magnifying glass). If macOS says it can't verify the app, see <a href="#firstopen">Opening it the first time</a>.</li>
       <li>Choose what to search: your whole Mac, or specific folders.</li>
       <li>Optional: turn on Full Disk Access so macOS doesn't ask about each folder (see below).</li>
       <li>Press <kbd>⌃</kbd><kbd>⌘</kbd><kbd>U</kbd> from any app and start typing. Search works right away; Unearth keeps reading in the background, newest files first.</li>
     </ol>
+
+    <h2 id="firstopen">Opening it the first time</h2>
+    <p>Unearth is sold directly, outside the Mac App Store, so the first time you open it macOS may say it “could not verify Unearth is free of malware”. To open it:</p>
+    <ol>
+      <li>Click <b>Done</b> (not Move to Trash) on that message.</li>
+      <li>Open <b>System Settings › Privacy &amp; Security</b> and scroll down to Security.</li>
+      <li>Next to “Unearth was blocked”, click <b>Open Anyway</b>, then confirm with your password or Touch ID.</li>
+    </ol>
+    <p>You only do this once. Unearth reads your files only on your Mac and never uploads them (see the <a href="privacy.html">privacy policy</a>).</p>
 
     <h2 id="access">Folder access: grant it once</h2>
     <p>macOS protects Desktop, Documents, Downloads, Mail and external drives. You have two choices:</p>
@@ -73,6 +82,7 @@
 
     <h2 id="trouble">Troubleshooting</h2>
     <details><summary>A file I expect isn't found</summary><p>Check that its folder is included in Settings › Folders and that Unearth has access to it (see Folder access). Files in hidden folders, app caches and build folders are skipped on purpose, and files that look like secrets are listed by name only.</p></details>
+    <details><summary>“Apple could not verify Unearth”</summary><p>Follow <a href="#firstopen">Opening it the first time</a>: System Settings › Privacy &amp; Security › Open Anyway. You only need to do it once.</p></details>
     <details><summary>macOS keeps asking for permission</summary><p>Turn on Full Disk Access for Unearth once. If you installed a new copy, macOS may ask one more time for the new app.</p></details>
     <details><summary>Search says it's still reading files</summary><p>The first read runs in the background and slows down on battery. Everything is findable by name within seconds; contents follow, newest first.</p></details>
     <details><summary>“The index is in use by another copy of Unearth”</summary><p>Only one copy may use the index at a time, to keep it safe. Quit the other copy (check the menu bar) and open Unearth again.</p></details>

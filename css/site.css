@@ -627,3 +627,4 @@ section[id] { scroll-margin-top: 84px; }
 .try .hero-demo { text-align: left; animation: none; }
 .try .demo-live { margin-left: auto; margin-right: auto; display: flex; width: fit-content; }
 .try .strip { padding: 26px 0 0; }
+.price-card .req { margin: 12px 0 0; font-size: 13.5px; font-weight: 600; color: var(--sub); }

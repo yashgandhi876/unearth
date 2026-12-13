@@ -317,5 +317,12 @@ export function mountNavSpy() {
     }
   }, { rootMargin: '-45% 0px -50% 0px' });
   for (const s of document.querySelectorAll('section[id], #demo')) io.observe(s);
-  document.getElementById('buy')?.addEventListener('click', e => e.preventDefault());
+  // Buying switches on when the pricing button carries a checkout link (data-checkout).
+  const buy = document.getElementById('buy');
+  const url = buy?.dataset.checkout?.trim();
+  if (buy && /^https:\/\//.test(url || '')) {
+    buy.href = url; buy.removeAttribute('aria-disabled'); buy.textContent = 'Buy for $9.99';
+    buy.rel = 'noopener';
+    const note = document.getElementById('get'); if (note) note.innerHTML = 'After paying you get an email with your download link. <a href="help.html#start">How to install</a>.';
+  } else buy?.addEventListener('click', e => e.preventDefault());
 }
