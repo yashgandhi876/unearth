@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>User guide — Unearth</title>
+  <meta name="description" content="How to set up and use Unearth on your Mac.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.dataset.theme = 'bloom';</script>
+</head>
+<body class="doc-page">
+  <header class="nav">
+    <a class="brand" href="index.html#top" aria-label="Unearth home"><img src="assets/icon.png" alt="" width="28" height="28"> Unearth</a>
+    <nav aria-label="Sections">
+      <a href="index.html#how">How it works</a><a href="index.html#safety">Safety</a><a href="privacy.html">Privacy</a>
+      <a href="index.html#features">Features</a><a href="index.html#demo">Try it</a><a href="index.html#pricing">Pricing</a>
+    </nav>
+    <a class="btn small buy-nav" href="index.html#pricing">Buy · $9.99</a>
+  </header>
+  <main class="doc">
+    <h1>User guide</h1>
+    <p class="doc-lede">What Unearth does, how it works, and how to get the most out of it.</p>
+    <nav class="toc"><a href="#what">What it does</a><a href="#start">Getting started</a><a href="#access">Folder access</a><a href="#search">Searching</a><a href="#keys">Shortcuts</a><a href="#trouble">Troubleshooting</a></nav>
+
+    <h2 id="what">What Unearth does</h2>
+    <p>Unearth finds files on your Mac by what's in them. Describe a file the way you remember it, like “March electricity bill” or “passport”, and it shows the exact file, the passage that matched and the folder it's in.</p>
+    <p>It reads PDFs (scanned ones too), photos and screenshots, Word, PowerPoint, Excel, CSV, Markdown, email and code. Ask for a value, like “amount due wifi bill”, and an answer card shows it, ready to copy.</p>
+
+    <h3>How it works</h3>
+    <ol>
+      <li><b>Reads.</b> Unearth reads the text in your files on your Mac. Text in images and scans is read with Apple's Vision framework, built into macOS.</li>
+      <li><b>Understands.</b> A small open-source language model inside the app (all-MiniLM-L6-v2) turns each passage into a “meaning” fingerprint, so “power bill” matches “Electric Service Statement”.</li>
+      <li><b>Finds.</b> When you search, Unearth combines meaning with exact words, dates and file types, and ranks the best passage in about 30 milliseconds.</li>
+    </ol>
+    <p>Nothing is uploaded. The index lives in <code>~/Library/Application Support/Unearth</code>, readable only by you.</p>
+
+    <h2 id="start">Getting started</h2>
+    <ol>
+      <li>Open <b>Unearth.dmg</b> and drag Unearth to Applications, then open it. It lives in the menu bar (the magnifying glass).</li>
+      <li>Choose what to search: your whole Mac, or specific folders.</li>
+      <li>Optional: turn on Full Disk Access so macOS doesn't ask about each folder (see below).</li>
+      <li>Press <kbd>⌃</kbd><kbd>⌘</kbd><kbd>U</kbd> from any app and start typing. Search works right away; Unearth keeps reading in the background, newest files first.</li>
+    </ol>
+
+    <h2 id="access">Folder access: grant it once</h2>
+    <p>macOS protects Desktop, Documents, Downloads, Mail and external drives. You have two choices:</p>
+    <ul>
+      <li><b>Once for everything (recommended):</b> System Settings › Privacy &amp; Security › Full Disk Access › turn on <b>Unearth</b>. The app shows a green check when it's on.</li>
+      <li><b>Folder by folder:</b> click <b>Allow</b> when macOS asks about each protected folder. macOS remembers your answer.</li>
+    </ul>
+    <p>You can turn access off at any time in the same place. Unearth only reads; it never changes, moves or deletes your files.</p>
+
+    <h2 id="search">Searching tips</h2>
+    <ul>
+      <li><b>Describe, don't recall names:</b> “lease for the apartment”, “dog birthday photos”, “kafka config”.</li>
+      <li><b>Add a time:</b> “March”, “last month”, “2025”.</li>
+      <li><b>Add a type:</b> “pdf”, “photos”, “spreadsheet”, or use the filter pills (⌘1–⌘6).</li>
+      <li><b>Ask for a value:</b> “amount due”, “policy number”, “passport expiry”, “when is the phone bill due”.</li>
+    </ul>
+
+    <h2 id="keys">Keyboard shortcuts</h2>
+    <table class="keys-table">
+      <tr><td><kbd>⌃</kbd><kbd>⌘</kbd><kbd>U</kbd></td><td>Open search (change it in Settings)</td></tr>
+      <tr><td><kbd>↑</kbd> <kbd>↓</kbd></td><td>Move through results</td></tr>
+      <tr><td><kbd>↩</kbd></td><td>Open the file</td></tr>
+      <tr><td><kbd>⌘</kbd><kbd>↩</kbd></td><td>Show in Finder</td></tr>
+      <tr><td><kbd>⌘</kbd><kbd>Y</kbd></td><td>Quick Look preview</td></tr>
+      <tr><td><kbd>⇧</kbd><kbd>⌘</kbd><kbd>C</kbd></td><td>Copy the file's path</td></tr>
+      <tr><td><kbd>⌥</kbd><kbd>⌘</kbd><kbd>C</kbd></td><td>Copy the answer card's value</td></tr>
+      <tr><td><kbd>Esc</kbd></td><td>Clear the search, or close</td></tr>
+    </table>
+
+    <h2 id="trouble">Troubleshooting</h2>
+    <details><summary>A file I expect isn't found</summary><p>Check that its folder is included in Settings › Folders and that Unearth has access to it (see Folder access). Files in hidden folders, app caches and build folders are skipped on purpose, and files that look like secrets are listed by name only.</p></details>
+    <details><summary>macOS keeps asking for permission</summary><p>Turn on Full Disk Access for Unearth once. If you installed a new copy, macOS may ask one more time for the new app.</p></details>
+    <details><summary>Search says it's still reading files</summary><p>The first read runs in the background and slows down on battery. Everything is findable by name within seconds; contents follow, newest first.</p></details>
+    <details><summary>“The index is in use by another copy of Unearth”</summary><p>Only one copy may use the index at a time, to keep it safe. Quit the other copy (check the menu bar) and open Unearth again.</p></details>
+    <details><summary>Start over</summary><p>Settings › Index › Erase and Rebuild. Your files are never touched; only Unearth's own index is rebuilt.</p></details>
+    <p class="doc-help">Still stuck? Email <a href="mailto:yashgandhi2020@gmail.com">yashgandhi2020@gmail.com</a>.</p>
+
+  </main>
+  <footer class="foot site-foot">
+    <div class="foot-brand">
+      <a class="brand" href="index.html#top"><img src="assets/icon.png" alt="" width="28" height="28"> Unearth</a>
+      <p>Find any file on your Mac by what's in it. Private, offline, $9.99 once.</p>
+    </div>
+    <nav class="foot-cols" aria-label="Footer">
+      <div><h4>Product</h4>
+        <a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="index.html#demo">Live demo</a><a href="index.html#pricing">Pricing</a><a href="index.html#get">Download</a></div>
+      <div><h4>Help</h4>
+        <a href="help.html">User guide</a><a href="help.html#start">Getting started</a><a href="help.html#access">Folder access</a><a href="help.html#trouble">Troubleshooting</a><a href="index.html#faq">FAQ</a></div>
+      <div><h4>Trust</h4>
+        <a href="index.html#safety">Safety</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of sale</a></div>
+      <div><h4>Support</h4>
+        <!-- Placeholder address: replace before launch. -->
+        <a href="mailto:yashgandhi2020@gmail.com">yashgandhi2020@gmail.com</a><span>Questions, bugs, feedback.</span></div>
+    </nav>
+    <div class="foot-base"><span>© 2026 Unearth</span><span>Made for people with too many PDFs.</span></div>
+  </footer>
+</body>
+</html>

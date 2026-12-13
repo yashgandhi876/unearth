@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Unearth — find any file on your Mac by what's in it</title>
+  <meta name="description" content="Unearth reads your PDFs, scans, photos, documents, spreadsheets and code on your Mac, and finds any file when you describe it. Private: nothing leaves your Mac.">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/demo.css">
+  <link rel="stylesheet" href="css/site.css">
+  <script>document.documentElement.dataset.theme = new URLSearchParams(location.search).get('theme') || 'bloom';</script>
+</head>
+<body>
+  <a class="skip" href="#demo">Skip to the live demo</a>
+
+  <header class="nav">
+    <a class="brand" href="#top" aria-label="Unearth home"><img src="assets/icon.png" alt="" width="28" height="28"> Unearth</a>
+    <nav aria-label="Sections">
+      <a href="#how">How it works</a>
+      <a href="#safety">Safety</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#features">Features</a>
+      <a href="#demo">Try it</a>
+      <a href="#pricing">Pricing</a>
+    </nav>
+    <a class="btn small buy-nav" href="#pricing">Buy · $9.99</a>
+  </header>
+
+  <main id="top">
+    <section class="hero solo">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> For Mac · runs entirely on your Mac</p>
+        <h1>Find any file<br>by <em>what's in it.</em></h1>
+        <p class="lede">Describe the file, not its name. Unearth reads the text in your PDFs, scans, photos, documents and spreadsheets, on your Mac and offline, then shows the exact file and the folder it's in.</p>
+        <div class="cta-row">
+          <a class="btn" href="#how">See how it works</a>
+          <a class="btn ghost" href="#demo">Try the live demo</a>
+        </div>
+        <ul class="facts" aria-label="Highlights">
+          <li><b>~30 ms</b> a search</li>
+          <li><b>0 bytes</b> uploaded</li>
+          <li><b>PDFs, scans</b> docs, code</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="how" id="how">
+      <h2>Describe it. Unearth finds it.</h2>
+      <div class="steps">
+        <article>
+          <span class="num">1</span>
+          <h3>Choose what to search</h3>
+          <p>A few folders, or the whole Mac. Unearth lists every file within seconds, then reads them in the background, newest first.</p>
+        </article>
+        <article>
+          <span class="num">2</span>
+          <h3>It reads everything</h3>
+          <p>Text in PDFs and Word files, cells in spreadsheets, words in scans and screenshots, what's in your photos, notes, emails and code.</p>
+        </article>
+        <article>
+          <span class="num">3</span>
+          <h3>Search by meaning</h3>
+          <p>“Power bill” finds the Cascade Power &amp; Light statement that never says “bill”. Add “pdf”, “photos” or “last month” to narrow it down.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="safety" id="safety">
+      <h2>Safe by design.</h2>
+      <p class="sub-lede">Unearth only ever reads. It's built so that nothing can go wrong with your files.</p>
+      <div class="sgrid">
+        <article><h3>Read-only</h3><p>Unearth never changes, moves or deletes your files. It only reads them to build its own search index.</p></article>
+        <article><h3>You choose what it sees</h3><p>Pick exact folders, or your whole Mac. Grant access once and change it any time in System Settings.</p></article>
+        <article><h3>Secrets stay unread</h3><p>Password exports, private keys and files that look like secrets are listed by name only, never read.</p></article>
+        <article><h3>Self-healing index</h3><p>If the index is ever damaged by a crash or full disk, Unearth sets it aside and rebuilds it from your files automatically.</p></article>
+      </div>
+    </section>
+
+    <section class="privacy" id="privacy">
+      <div class="lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="16" r="1.3"/></svg></div>
+      <h2>Your files never leave your Mac.</h2>
+      <ul class="checks">
+        <li><b>No account, no servers, no analytics.</b> There is nothing to sign in to and nowhere to send your files.</li>
+        <li><b>Read on your Mac.</b> Text in images uses Apple's Vision framework; meaning uses a small open model inside the app.</li>
+        <li><b>Index kept private.</b> Stored only on your Mac, readable only by you, and kept out of Time Machine backups.</li>
+        <li><b>Secrets skipped.</b> Password exports, private keys (.kdbx, .pem, id_rsa…) and text that looks like a secret key are never read.</li>
+      </ul>
+      <p class="aside">Even this demo runs in your browser: the model and the sample files are downloaded once, and your searches stay on this page.</p>
+    </section>
+
+    <section class="features" id="features">
+      <h2>Everything you need to find anything.</h2>
+      <p class="sub-lede">Built for the files you actually keep: bills, IDs, receipts, tickets, contracts, photos and code.</p>
+      <div class="fgrid">
+        <article><span class="ficon">🔎</span><h3>Search by meaning</h3><p>“Power bill” finds a statement that only says “Electric Service”. Describe the file the way you remember it.</p></article>
+        <article><span class="ficon">💡</span><h3>Answer cards</h3><p>Ask “amount due wifi bill” or “passport expiry” and get the value itself, ready to copy. No opening the PDF.</p></article>
+        <article><span class="ficon">📷</span><h3>Reads scans &amp; photos</h3><p>Text in scanned PDFs, receipts and screenshots is read on your Mac, and photos are found by what's in them.</p></article>
+        <article><span class="ficon">⚡</span><h3>Instant, from anywhere</h3><p>One shortcut opens the search panel over any app. Results in about 30 ms, even across hundreds of thousands of passages.</p></article>
+        <article><span class="ficon">📁</span><h3>Exact path, one key</h3><p>See the folder it's in. ↩ opens it, ⌘↩ shows it in Finder, ⌘Y previews it with Quick Look.</p></article>
+        <article><span class="ficon">🗓️</span><h3>Understands dates &amp; types</h3><p>“March”, “last month”, “2025”, “PDFs”, “photos”: Unearth turns them into filters automatically.</p></article>
+      </div>
+    </section>
+
+    <section class="reads" id="reads">
+      <div class="reads-copy">
+        <h2>It reads what's <em>inside</em>.</h2>
+        <p>Even a phone photo of a paper receipt. Apple's Vision framework finds the words on your Mac, and Unearth remembers what they mean, so “school tuition receipt” finds it a year later.</p>
+        <ul class="formats">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><b>PDFs</b><span>bills, statements, tickets, scanned ones too</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8V5a1 1 0 0 1 1-1h3M16 4h3a1 1 0 0 1 1 1v3M20 16v3a1 1 0 0 1-1 1h-3M8 20H5a1 1 0 0 1-1-1v-3"/><path d="M8 10h8M8 14h5"/></svg><b>Photos &amp; scans</b><span>text on receipts and IDs, and what a photo shows</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M9 9h4M9 13h7M9 17h7"/></svg><b>Documents</b><span>Word, RTF, HTML, Markdown, PowerPoint</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 10h16M4 15h16M10 4v16"/></svg><b>Spreadsheets</b><span>Excel, CSV, OpenDocument</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><b>Email &amp; notes</b><span>saved mail and text notes</span></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 8-4 4 4 4M15 8l4 4-4 4"/></svg><b>Code</b><span>Java, YAML, JSON and 80 more formats</span></li>
+        </ul>
+      </div>
+      <div class="ocr" data-receipt role="img" aria-label="Animation: a photographed school fee receipt is read word by word, then the search “school fees receipt” highlights the matching words."></div>
+    </section>
+
+    <section class="panel-shot">
+      <div class="shot-copy">
+        <h2>Spotlight-fast. <br>Finder-exact.</h2>
+        <p>Press your shortcut from any app. Results show the passage that matched, the full path, and one key to open the file or show it in Finder.</p>
+        <ul class="keys">
+          <li><kbd>↩</kbd> Open the file</li>
+          <li><kbd>⌘</kbd><kbd>↩</kbd> Show in Finder</li>
+          <li><kbd>⌘</kbd><kbd>Y</kbd> Quick Look</li>
+          <li><kbd>⇧</kbd><kbd>⌘</kbd><kbd>C</kbd> Copy path</li>
+        </ul>
+      </div>
+      <div class="numbers">
+        <div><b>2,546</b><span>files fully read in under 4 minutes on an M1 Pro</span></div>
+        <div><b>~30 ms</b><span>a search, typically 20–60 ms across 21,000 passages</span></div>
+        <div><b>Seconds</b><span>until every file is findable by name, before its contents are read</span></div>
+      </div>
+    </section>
+
+    <section class="try" id="demo" aria-labelledby="try-h">
+      <div class="try-head">
+        <p class="eyebrow"><span class="dot"></span> Try it</p>
+        <h2 id="try-h">Now try it yourself.</h2>
+        <p>The same search engine, running right here in your browser on 32 made-up files. Type what you remember about a file.</p>
+      </div>
+      <div class="hero-demo" aria-label="Live demo">
+        <p class="demo-live"><span class="live-dot" aria-hidden="true"></span><b>Live demo</b> · not a video. Click the search box and type anything.</p>
+        <div class="demo-mount" data-demo>
+          <noscript><p class="noscript">The live demo needs JavaScript.</p></noscript>
+        </div>
+        <p class="demo-caption">A real search, running in your browser on 32 made-up files (every name and number is fictional). Requests sent by your searches: <b class="sent" id="sent">0</b></p>
+      </div>
+      <div class="strip" aria-label="Try these searches">
+        <p>Or click one to search the demo:</p>
+        <div class="strip-row">
+          <button data-q="passport">passport</button>
+          <button data-q="wifi bill">wifi bill</button>
+          <button data-q="boarding pass to honolulu">boarding pass to honolulu</button>
+          <button data-q="photos of the beach">photos of the beach</button>
+          <button data-q="kafka config">kafka config</button>
+          <button data-q="health insurance policy">health insurance policy</button>
+          <button data-q="what did the doctor prescribe">what did the doctor prescribe</button>
+          <button data-q="school tuition receipt">school tuition receipt</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="save" id="save">
+      <h2>3½ minutes of digging, or 0.03 seconds.</h2>
+      <p class="sub-lede">Same file, two ways. Watch both run.</p>
+      <div class="race" data-race>
+        <div class="lane hunt">
+          <div class="lane-head"><span>📂 The usual way: digging through folders</span><b data-hunt-time>0:00</b></div>
+          <ol data-hunt></ol>
+        </div>
+        <div class="lane ask">
+          <div class="lane-head"><span>✨ With Unearth</span><b data-ask-time>0.00 s</b></div>
+          <div class="race-search"><span class="race-glass" aria-hidden="true"></span><span class="race-q"></span><span class="race-caret"></span></div>
+          <div class="race-res"><span class="race-thumb">PDF</span><div><b>Cascade_Power_Mar_2026.pdf</b><small>~/Documents/Bills · “Electric Service Statement for March 2026”</small></div></div>
+          <div class="race-answer race-res"><small>TOTAL AMOUNT DUE</small><b>$82.60</b></div>
+        </div>
+        <div class="verdict" data-verdict>You just got <b>3 min 27 s</b> back. <button type="button" data-replay>↻ Replay</button></div>
+      </div>
+      <p class="race-note">An illustrative example of a common hunt, sped up. Your folders may be tidier, or messier.</p>
+
+      <div class="calc" data-savings>
+        <h3>How much time would you get back?</h3>
+        <label>I look for a file <output data-per-out>5</output> times a week
+          <input type="range" min="1" max="30" value="5" data-per aria-label="Searches per week"></label>
+        <label>and it usually takes <output data-mins-out>3</output> minutes
+          <input type="range" min="1" max="10" value="3" data-mins aria-label="Minutes per search"></label>
+        <p class="calc-out">That's about <b data-hours>13</b> hours a year, back for $9.99.</p>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <h2>Why Unearth, and not the others?</h2>
+      <div class="why-table" role="table" aria-label="Comparison">
+        <div class="row head" role="row"><span role="columnheader"></span><span role="columnheader">Keyword search<small>Spotlight, Finder</small></span><span role="columnheader">Cloud AI search<small>upload-based tools</small></span><span role="columnheader" class="us">Unearth</span></div>
+        <div class="row" role="row"><span role="rowheader">Finds files by meaning, not exact words</span><span class="no">✕</span><span class="yes">✓</span><span class="yes us">✓</span></div>
+        <div class="row" role="row"><span role="rowheader">Reads scanned PDFs, receipts &amp; screenshots</span><span class="part">Partly</span><span class="yes">✓</span><span class="yes us">✓</span></div>
+        <div class="row" role="row"><span role="rowheader">Answers with the value: amount, date, ID</span><span class="no">✕</span><span class="part">Sometimes</span><span class="yes us">✓</span></div>
+        <div class="row" role="row"><span role="rowheader">Your files never leave your Mac</span><span class="yes">✓</span><span class="no">✕</span><span class="yes us">✓</span></div>
+        <div class="row" role="row"><span role="rowheader">Works offline</span><span class="yes">✓</span><span class="no">✕</span><span class="yes us">✓</span></div>
+        <div class="row" role="row"><span role="rowheader">Price</span><span>Built in</span><span>Monthly subscription</span><span class="us"><b>$9.99 once</b></span></div>
+      </div>
+    </section>
+
+    <section class="get pricing" id="pricing">
+      <h2>One price. Yours forever.</h2>
+      <p>No subscription, no account, no cloud.</p>
+      <div class="price-card">
+        <img src="assets/icon.png" alt="" width="64" height="64">
+        <h3>Unearth for Mac</h3>
+        <div class="price"><span class="cur">$</span>9<span class="cents">.99</span></div>
+        <p class="once">one-time purchase</p>
+        <ul class="checks">
+          <li>Search every PDF, scan, photo, document and spreadsheet by meaning</li>
+          <li>Answer cards: amounts, due dates and policy numbers, ready to copy</li>
+          <li>Runs 100% on your Mac, works offline</li>
+          <li>All future updates included</li>
+          <li>macOS 14 Sonoma or later on Apple silicon</li>
+        </ul>
+        <a class="btn buy" id="buy" href="#pricing" aria-disabled="true">Buy for $9.99 · coming soon</a>
+        <p class="terms">All sales are final. No refunds, so please try the free live demo first.</p>
+      </div>
+      <p id="get" class="get-note">Downloads open soon. <a href="#demo">Try the demo meanwhile</a>.</p>
+    </section>
+
+    <section class="faq" id="faq">
+      <h2>Questions</h2>
+      <details><summary>How is this different from Spotlight?</summary><p>Spotlight matches the words you type. Unearth matches what you mean: “electricity bill” finds a statement that only says “Cascade Power &amp; Light” and “kWh”, and “beach photos” finds pictures by what's in them. That includes scanned PDFs and screenshots, ranked by what they mean rather than which words match.</p></details>
+      <details><summary>Does it work offline?</summary><p>Yes. Everything — reading files, recognising text, matching meaning — happens on your Mac, with or without the internet.</p></details>
+      <details><summary>Will it slow my Mac down?</summary><p>The first read happens in the background, newest files first, and slows down on battery or when your Mac is warm. After that it only reads files that change.</p></details>
+      <details><summary>Which Macs does it run on?</summary><p>macOS 14 Sonoma or later. It is fastest on Apple silicon.</p></details>
+      <details><summary>Does it use the cloud or an AI service?</summary><p>No. A small open-source model (all-MiniLM-L6-v2, 23 MB) runs inside the app, and text in images is read with Apple's Vision framework, which is part of macOS. Nothing is uploaded and there is no account.</p></details>
+      <details><summary>What does it cost?</summary><p>$9.99 once. No subscription, and updates are included. All sales are final with no refunds, so try the live demo above first.</p></details>
+      <details><summary>How do I delete the index?</summary><p>Settings › Index › Erase and Rebuild, or quit the app and delete ~/Library/Application Support/Unearth. Your files are never changed, only read.</p></details>
+      <details><summary>Can I keep folders out?</summary><p>Yes. Choose exactly which folders to search, and add folders to skip. Hidden folders, app caches and build folders are always skipped.</p></details>
+    </section>
+
+  </main>
+
+  <footer class="foot site-foot">
+    <div class="foot-brand">
+      <a class="brand" href="index.html#top"><img src="assets/icon.png" alt="" width="28" height="28"> Unearth</a>
+      <p>Find any file on your Mac by what's in it. Private, offline, $9.99 once.</p>
+    </div>
+    <nav class="foot-cols" aria-label="Footer">
+      <div><h4>Product</h4>
+        <a href="index.html#how">How it works</a><a href="index.html#features">Features</a><a href="index.html#demo">Live demo</a><a href="index.html#pricing">Pricing</a><a href="index.html#get">Download</a></div>
+      <div><h4>Help</h4>
+        <a href="help.html">User guide</a><a href="help.html#start">Getting started</a><a href="help.html#access">Folder access</a><a href="help.html#trouble">Troubleshooting</a><a href="index.html#faq">FAQ</a></div>
+      <div><h4>Trust</h4>
+        <a href="index.html#safety">Safety</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of sale</a></div>
+      <div><h4>Support</h4>
+        <!-- Placeholder address: replace before launch. -->
+        <a href="mailto:yashgandhi2020@gmail.com">yashgandhi2020@gmail.com</a><span>Questions, bugs, feedback.</span></div>
+    </nav>
+    <div class="foot-base"><span>© 2026 Unearth</span><span>Made for people with too many PDFs.</span></div>
+  </footer>
+
+  <!-- Plain scripts, not modules, so the page also works when index.html is opened straight from Finder. -->
+  <script src="demo/index.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
