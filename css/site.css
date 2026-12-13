@@ -628,3 +628,8 @@ section[id] { scroll-margin-top: 84px; }
 .try .demo-live { margin-left: auto; margin-right: auto; display: flex; width: fit-content; }
 .try .strip { padding: 26px 0 0; }
 .price-card .req { margin: 12px 0 0; font-size: 13.5px; font-weight: 600; color: var(--sub); }
+
+/* Direct download */
+.dl-note { margin-top: 12px; font-size: 14px; color: var(--sub); text-align: center; }
+[data-theme="glass"] .dl-note, [data-theme="paper"] .dl-note { text-align: left; }
+.price-card .btn.dl { display: flex; width: 100%; box-sizing: border-box; margin-top: 10px; text-align: center; }
