@@ -633,3 +633,13 @@ section[id] { scroll-margin-top: 84px; }
 .dl-note { margin-top: 12px; font-size: 14px; color: var(--sub); text-align: center; }
 [data-theme="glass"] .dl-note, [data-theme="paper"] .dl-note { text-align: left; }
 .price-card .btn.dl { display: flex; width: 100%; box-sizing: border-box; margin-top: 10px; text-align: center; }
+
+/* Phones and touch screens: fingers need about 44px */
+@media (max-width: 860px), (pointer: coarse) {
+  .brand { min-height: 44px; }
+  .btn.small { min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; }
+  .nav nav a { display: inline-flex; align-items: center; min-height: 44px; box-sizing: border-box; font-size: 14.5px; }
+  .foot-cols a { display: flex; align-items: center; min-height: 44px; margin: 0; }
+  .ocr-replay, .verdict button { min-height: 44px; }
+  .doc summary { padding-block: 10px; }
+}

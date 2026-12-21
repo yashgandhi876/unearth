@@ -166,3 +166,10 @@
 .ud-invite .ud-field { box-shadow: inset 0 0 0 2px rgba(91, 61, 245, .55); border-radius: 12px; animation: invite 1.8s ease-in-out infinite; }
 @keyframes invite { 50% { box-shadow: inset 0 0 0 2px rgba(224, 72, 154, .55); } }
 @media (prefers-reduced-motion: reduce) { .ud-nudge.show, .ud-invite .ud-field { animation: none; } }
+
+/* Phones and touch screens: fingers need about 44px */
+@media (max-width: 860px), (pointer: coarse) {
+  .ud-pill { min-height: 40px; padding: 5px 14px; font-size: 14px; }
+  .ud-example { min-height: 44px; font-size: 14px; }
+  .ud-input { min-height: 44px; }
+}
