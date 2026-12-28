@@ -317,12 +317,4 @@ export function mountNavSpy() {
     }
   }, { rootMargin: '-45% 0px -50% 0px' });
   for (const s of document.querySelectorAll('section[id], #demo')) io.observe(s);
-  // The free-key button switches on when the pricing button carries a checkout link (data-checkout).
-  const buy = document.getElementById('buy');
-  const url = buy?.dataset.checkout?.trim();
-  if (buy && /^https:\/\//.test(url || '')) {
-    buy.href = url; buy.removeAttribute('aria-disabled'); buy.textContent = 'Get your free key';
-    buy.rel = 'noopener';
-    const note = document.getElementById('get'); if (note) note.innerHTML = 'Unearth is free. Get your free license key by email, download the app, and paste the key in to unlock it. <a href="help.html#start">How to install</a>.';
-  } else buy?.addEventListener('click', e => e.preventDefault());
 }
