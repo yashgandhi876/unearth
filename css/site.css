@@ -499,6 +499,8 @@ section[id] { scroll-margin-top: 84px; }
 .fgrid article:hover, .sgrid article:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -18px rgba(60, 40, 120, .45); }
 .fgrid h3, .sgrid h3 { margin: 10px 0 6px; font-size: 18px; }
 .fgrid p, .sgrid p { margin: 0; color: var(--sub); font-size: 15.5px; line-height: 1.5; }
+.fgrid article.wide { grid-column: 1 / -1; }
+.fgrid h3 small { margin-left: 6px; padding: 2px 8px; border-radius: 999px; font-size: 12px; font-weight: 600; background: var(--ink, #1d1830); color: var(--card, #fff); vertical-align: 2px; }
 .ficon { font-size: 26px; display: inline-grid; place-items: center; width: 48px; height: 48px; border-radius: 14px;
   background: color-mix(in srgb, var(--accent) 10%, transparent); }
 .sgrid article { border-top: 4px solid #30d158; }
