@@ -27,7 +27,7 @@
  "operatingSystem": "macOS 14 or later, Apple silicon",
  "offers": {
   "@type": "Offer",
-  "price": "0",
+  "price": "9.99",
   "priceCurrency": "USD"
  },
  "author": {
@@ -56,7 +56,7 @@
       <a href="#demo">Try it</a>
       <a href="#pricing">Pricing</a>
     </nav>
-    <a class="btn small buy-nav" href="#pricing">Get it free</a>
+    <a class="btn small buy-nav" href="#pricing">Buy · $9.99</a>
   </header>
 
   <main id="top">
@@ -70,7 +70,7 @@
           <a class="btn ghost" href="#how">See how it works</a>
           <a class="btn ghost" href="#demo">Try the live demo</a>
         </div>
-        <p class="dl-note">Free · no account, no key · Apple silicon, macOS 14+</p>
+        <p class="dl-note">Free download · unlock with a $9.99 license key · Apple silicon, macOS 14+</p>
         <ul class="facts" aria-label="Highlights">
           <li><b>~30 ms</b> a search</li>
           <li><b>0 bytes</b> uploaded</li>
@@ -115,7 +115,7 @@
       <div class="lock"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/><circle cx="12" cy="16" r="1.3"/></svg></div>
       <h2>Your files never leave your Mac.</h2>
       <ul class="checks">
-        <li><b>No account, no analytics.</b> There is nothing to sign in to and nowhere to send your files.</li>
+        <li><b>No account, no analytics.</b> There is nothing to sign in to and nowhere to send your files. The only thing the app ever sends is your license key, to activate it.</li>
         <li><b>Read on your Mac.</b> Text in images uses Apple's Vision framework; meaning uses a small open model inside the app.</li>
         <li><b>Index kept private.</b> Stored only on your Mac, readable only by you, and kept out of Time Machine backups.</li>
         <li><b>Secrets skipped.</b> Password exports, private keys (.kdbx, .pem, id_rsa…) and text that looks like a secret key are never read.</li>
@@ -223,7 +223,7 @@
           <input type="range" min="1" max="30" value="5" data-per aria-label="Searches per week"></label>
         <label>and it usually takes <output data-mins-out>3</output> minutes
           <input type="range" min="1" max="10" value="3" data-mins aria-label="Minutes per search"></label>
-        <p class="calc-out">That's about <b data-hours>13</b> hours a year, back for free.</p>
+        <p class="calc-out">That's about <b data-hours>13</b> hours a year, back for $9.99.</p>
       </div>
     </section>
 
@@ -236,43 +236,47 @@
         <div class="row" role="row"><span role="rowheader">Answers with the value: amount, date, ID</span><span class="no">✕</span><span class="part">Sometimes</span><span class="yes us">✓</span></div>
         <div class="row" role="row"><span role="rowheader">Your files never leave your Mac</span><span class="yes">✓</span><span class="no">✕</span><span class="yes us">✓</span></div>
         <div class="row" role="row"><span role="rowheader">Works offline</span><span class="yes">✓</span><span class="no">✕</span><span class="yes us">✓</span></div>
-        <div class="row" role="row"><span role="rowheader">Price</span><span>Built in</span><span>Monthly subscription</span><span class="us"><b>Free</b></span></div>
+        <div class="row" role="row"><span role="rowheader">Price</span><span>Built in</span><span>Monthly subscription</span><span class="us"><b>$9.99 once</b></span></div>
       </div>
     </section>
 
     <section class="get pricing" id="pricing">
-      <h2>Free. Yours forever.</h2>
+      <h2>One price. Yours forever.</h2>
       <p>No subscription, no account, no cloud.</p>
       <div class="price-card">
         <img src="assets/icon.png" alt="" width="64" height="64">
         <h3>Unearth for Mac</h3>
-        <div class="price">Free</div>
-        <p class="once">no payment, no subscription</p>
+        <div class="price"><span class="cur">$</span>9<span class="cents">.99</span></div>
+        <p class="once">one-time purchase</p>
         <ul class="checks">
           <li>Search every PDF, scan, photo, document and spreadsheet by meaning</li>
           <li>Answer cards: amounts, due dates and policy numbers, ready to copy</li>
           <li>Upcoming: a list of bills, IDs and insurance coming due</li>
           <li>Runs 100% on your Mac, works offline</li>
-          <li>Use it on all your Macs</li>
+          <li>Use it on up to 2 of your Macs</li>
           <li>All future updates included</li>
           <li>macOS 14 Sonoma or later on Apple silicon</li>
         </ul>
-        <a class="btn buy" href="https://github.com/yashgandhi876/unearth/releases/latest/download/Unearth.dmg" download>Download for free</a>
+        <!-- Checkout link (Dodo Payments) lives in href and data-checkout. -->
+        <a class="btn buy" id="buy" href="https://checkout.dodopayments.com/buy/pdt_0NtyXwDxUSYPcn8IX5jrp?quantity=1" rel="noopener" data-checkout="https://checkout.dodopayments.com/buy/pdt_0NtyXwDxUSYPcn8IX5jrp?quantity=1">Buy for $9.99</a>
+        <a class="btn ghost dl" href="https://github.com/yashgandhi876/unearth/releases/latest/download/Unearth.dmg" download>Download Unearth.dmg</a>
         <p class="req">Needs a Mac with Apple silicon (M1 or newer) and macOS 14 or later.</p>
+        <p class="terms">All sales are final. No refunds, so please try the free live demo first. Secure checkout by Dodo Payments, our reseller, which handles payment and sales tax.</p>
       </div>
-      <p id="get" class="get-note">Download it, drag it to Applications and open it. <a href="help.html#start">How to install</a>.</p>
+      <p id="get" class="get-note">Download the app any time, it's free. After paying you get an email with your license key; paste it into Unearth to unlock it. <a href="help.html#start">How to install</a>.</p>
     </section>
 
     <section class="faq" id="faq">
       <h2>Questions</h2>
       <details><summary>How is this different from Spotlight?</summary><p>Spotlight matches the words you type. Unearth matches what you mean: “electricity bill” finds a statement that only says “Cascade Power &amp; Light” and “kWh”, and “beach photos” finds pictures by what's in them. That includes scanned PDFs and screenshots, ranked by what they mean rather than which words match.</p></details>
       <details><summary>Will Upcoming find every due date?</summary><p>No. It lists a date only when the paper states it clearly, and leaves out the rest. In our tests on made-up papers it missed about 1 in 4. Use it as a helpful extra, not as your only reminder.</p></details>
-      <details><summary>Does it work offline?</summary><p>Yes. Everything — reading files, recognising text, matching meaning — happens on your Mac, with or without the internet.</p></details>
-      <details><summary>Can I use it on more than one Mac?</summary><p>Yes, on as many as you like. Download it on each one.</p></details>
+      <details><summary>Does it work offline?</summary><p>Yes. Activating your license key needs the internet once. After that everything — reading files, recognising text, matching meaning — happens on your Mac, with or without the internet.</p></details>
+      <details><summary>Can I download it before buying?</summary><p>Yes. The download is free and always the latest version. Unearth asks for a license key before it reads or searches anything, so buy a key here and paste it in to unlock it.</p></details>
+      <details><summary>Can I use it on more than one Mac?</summary><p>Yes, each license key works on up to 2 Macs you own. Moving to a new Mac? Open Settings › License on the old one and click Deactivate, then activate on the new one.</p></details>
       <details><summary>Will it slow my Mac down?</summary><p>The first read happens in the background, newest files first, and slows down on battery or when your Mac is warm. After that it only reads files that change.</p></details>
       <details><summary>Which Macs does it run on?</summary><p>Macs with Apple silicon (M1 or newer) running macOS 14 Sonoma or later. It does not run on Intel Macs.</p></details>
       <details><summary>Does it use the cloud or an AI service?</summary><p>No. A small open-source model (all-MiniLM-L6-v2, 23 MB) runs inside the app, and text in images is read with Apple's Vision framework, which is part of macOS. Nothing is uploaded and there is no account.</p></details>
-      <details><summary>What does it cost?</summary><p>Nothing. Unearth is free, updates included, with no subscription.</p></details>
+      <details><summary>What does it cost?</summary><p>$9.99 once. No subscription, and updates are included. All sales are final with no refunds, so try the live demo above first.</p></details>
       <details><summary>How do I delete the index?</summary><p>Settings › Index › Erase and Rebuild, or quit the app and delete ~/Library/Application Support/Unearth. Your files are never changed, only read.</p></details>
       <details><summary>Can I keep folders out?</summary><p>Yes. Choose exactly which folders to search, and add folders to skip. Hidden folders, app caches and build folders are always skipped.</p></details>
     </section>
@@ -282,7 +286,7 @@
   <footer class="foot site-foot">
     <div class="foot-brand">
       <a class="brand" href="index.html#top"><img src="assets/icon.png" alt="" width="28" height="28"> Unearth</a>
-      <p>Find any file on your Mac by what's in it. Private, offline, free.</p>
+      <p>Find any file on your Mac by what's in it. Private, offline, $9.99 once.</p>
     </div>
     <nav class="foot-cols" aria-label="Footer">
       <div><h4>Product</h4>
@@ -290,7 +294,7 @@
       <div><h4>Help</h4>
         <a href="help.html">User guide</a><a href="help.html#start">Getting started</a><a href="help.html#access">Folder access</a><a href="help.html#trouble">Troubleshooting</a><a href="index.html#faq">FAQ</a></div>
       <div><h4>Trust</h4>
-        <a href="index.html#safety">Safety</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of use</a></div>
+        <a href="index.html#safety">Safety</a><a href="privacy.html">Privacy policy</a><a href="terms.html">Terms of sale</a></div>
       <div><h4>Support</h4>
         <!-- Placeholder address: replace before launch. -->
         <a href="mailto:codersam2020@gmail.com">codersam2020@gmail.com</a><span>Questions, bugs, feedback.</span></div>
@@ -300,7 +304,7 @@
 
   <!-- Plain scripts, not modules, so the page also works when index.html is opened straight from Finder. -->
   <script src="demo/index.js"></script>
-  <script src="js/site.js?v=3"></script>
+  <script src="js/site.js?v=4"></script>
   <!-- Cloudflare Web Analytics: cookieless page-view counts -->
   <script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "31c7937f9d64499c893aa2bbc71e0399"}'></script>
 </body>
