@@ -76,7 +76,8 @@
     <ul>
       <li><b>Paid or renewed?</b> Press <kbd>⌘</kbd><kbd>D</kbd> or click the check mark to mark it done.</li>
       <li><b>Reminders are off until you turn them on:</b> Settings › General › Notify me before the date, then click <b>Allow</b> when macOS asks. They come at 9 AM: 2 days before a bill, 2 weeks and 3 days before insurance ends, 2 months and 2 weeks before an ID expires, and on the day itself.</li>
-      <li><b>Some dates are missed.</b> Upcoming leaves out dates it isn't sure of: in our tests on made-up papers it missed about 1 in 4. Check the file for anything important.</li>
+      <li><b>Some dates are missed.</b> In our tests on made-up papers, Upcoming missed about 1 in 4.</li>
+      <li><b>“Check this date in the file”</b> marks dates that Unearth is less sure of. A few of them can be wrong, so open the file before you rely on one.</li>
       <li><b>Don't want it?</b> Turn off “Show what's coming due” in Settings › General.</li>
     </ul>
     <p>The dates are read on your Mac, like everything else in Unearth.</p>
@@ -97,6 +98,7 @@
 
     <h2 id="trouble">Troubleshooting</h2>
     <details><summary>A file I expect isn't found</summary><p>Check that its folder is included in Settings › Folders and that Unearth has access to it (see Folder access). Files in hidden folders, app caches and build folders are skipped on purpose, and files that look like secrets are listed by name only.</p></details>
+    <details><summary>Words in a picture or scan aren't found</summary><p>Update to version 0.4.3 or newer. Earlier versions could save a picture without its text. After the update, Unearth checks your older pictures and PDFs once in the background, so keep your Mac plugged in for a while.</p></details>
     <details><summary>“That key wasn't found”</summary><p>Copy the key again from your purchase email, all of it, without extra text. Keys are letters, numbers and dashes.</p></details>
     <details><summary>“This key is already active on the maximum number of Macs”</summary><p>Each key works on 2 Macs. On a Mac you no longer use, open Settings › License and click Deactivate This Mac. If that Mac is gone, email us and we'll reset the key.</p></details>
     <details><summary>“Couldn't reach the license server”</summary><p>Activation needs the internet once. Check your connection (and any VPN or firewall), then try again.</p></details>
